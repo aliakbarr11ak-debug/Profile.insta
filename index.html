@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aliakbarr | Profile</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background:
+                radial-gradient(circle at top, rgba(212, 175, 55, 0.12) 0%, rgba(10, 10, 13, 0) 48%),
+                linear-gradient(160deg, #09090b 0%, #121216 55%, #0c0c0f 100%);
+            color: #f4f4f6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 36px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 410px;
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 104px;
+            height: 104px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(212, 175, 55, 0.55);
+            margin-bottom: 16px;
+            box-shadow:
+                0 0 0 5px rgba(212, 175, 55, 0.08),
+                0 14px 35px rgba(0, 0, 0, 0.65);
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            color: #fafafa;
+            margin-bottom: 6px;
+        }
+
+        .bio {
+            font-size: 13.5px;
+            color: #b8b4a8;
+            letter-spacing: 0.3px;
+            margin-bottom: 30px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            padding: 16px 20px;
+            border-radius: 15px;
+            color: #f4f4f6;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+            backdrop-filter: blur(12px);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+        }
+
+        .link-card:hover {
+            background: linear-gradient(145deg, rgba(212, 175, 55, 0.14), rgba(255, 255, 255, 0.05));
+            border-color: rgba(232, 203, 118, 0.65);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45), 0 0 18px rgba(212, 175, 55, 0.14);
+        }
+
+        .link-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .link-left i {
+            font-size: 20px;
+            width: 24px;
+            text-align: center;
+            color: #e3c46b;
+        }
+
+        .arrow {
+            color: rgba(227, 196, 107, 0.72);
+            font-size: 12.5px;
+            transition: transform 0.25s ease;
+        }
+
+        .link-card:hover .arrow {
+            transform: translateX(3px);
+        }
+
+        footer {
+            margin-top: 36px;
+            font-size: 12px;
+            letter-spacing: 0.6px;
+            color: #7c7a74;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="1000000619.webp" alt="aliakbarr Profile Photo" class="profile-pic">
+
+        <h1 class="name">aliakbarr</h1>
+        <p class="bio">Curated spaces • Connect below</p>
+
+        <div class="links">
+            <a href="https://www.instagram.com/aaliakbarr.r?cnvx=MXgzNGVsY3V6MzV2Ng==" target="_blank" class="link-card">
+                <div class="link-left">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram (@aaliakbarr.r)</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://www.instagram.com/iykyk.syr?cnvx=dzRlMmUydmEzbHg2" target="_blank" class="link-card">
+                <div class="link-left">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram (@iykyk.syr)</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://www.instagram.com/channel/BOlUyF5Fkvgru_Ss/" target="_blank" class="link-card">
+                <div class="link-left">
+                    <i class="fa-solid fa-comments"></i>
+                    <span>IG Channel • Lost in thought</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://www.snapchat.com/add/aaliakbarrrr?share_id=7m_6eJIOT2c&locale=en-IN" target="_blank" class="link-card">
+                <div class="link-left">
+                    <i class="fa-brands fa-snapchat"></i>
+                    <span>Snapchat (@aaliakbarrrr)</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+        </div>
+
+        <footer>
+            © 2026 aliakbarr
+        </footer>
+    </div>
+
+</body>
+</html>
